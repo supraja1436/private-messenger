@@ -1,0 +1,1 @@
+ALTER TABLE "group_members" ADD COLUMN "role" text DEFAULT 'member' NOT NULL;

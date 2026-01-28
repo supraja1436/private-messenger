@@ -1,0 +1,27 @@
+{
+  "version": "7",
+  "dialect": "postgresql",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "7",
+      "when": 1768995203707,
+      "tag": "0000_deep_vivisector",
+      "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "7",
+      "when": 1768996028824,
+      "tag": "0001_classy_cable",
+      "breakpoints": true
+    },
+    {
+      "idx": 2,
+      "version": "7",
+      "when": 1769137438360,
+      "tag": "0002_calm_xorn",
+      "breakpoints": true
+    }
+  ]
+}
